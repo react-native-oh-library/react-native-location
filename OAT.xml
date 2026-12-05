@@ -63,6 +63,8 @@
 				<filteritem type="filepath" name="example/.*" desc="资源文件"/>
 				<filteritem type="filename" name="*.har" desc="构建产物har包，二进制归档文件"/>
 				<filteritem type="filepath" name="screenshots/.*" desc="原库截图资源，二进制文件"/>
+				<filteritem type="filepath" name="harmony/AppScope/resources/base/media/background.png" desc="应用分层图标背景资源，PNG二进制文件"/>
+				<filteritem type="filepath" name="harmony/AppScope/resources/base/media/foreground.png" desc="应用分层图标前景资源，PNG二进制文件"/>
 				<filteritem type="filepath" name="harmony/location/src/main/ets/RNLocationTurboModule.ets" desc="本库新增源码文件，含中文注释被工具误判为二进制文件，实际为文本源码"/>
 				<filteritem type="filepath" name="harmony/location/src/main/ets/LocationTurboModulesFactory.ets" desc="本库新增源码文件，含中文注释被工具误判为二进制文件，实际为文本源码"/>
 				<filteritem type="filepath" name="src/specs/v1/NativeRNLocation.ts" desc="本库新增codegen Spec文件，被工具误判为二进制文件，实际为文本源码"/>
